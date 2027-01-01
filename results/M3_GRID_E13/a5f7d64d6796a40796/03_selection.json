@@ -1,0 +1,16 @@
+{
+  "selected": "R180_S50_M35",
+  "top_ndcg": "R180_S50_M35",
+  "epoch": 13,
+  "updates": 11067530,
+  "gamma": 0.5,
+  "rule_scale": 1.0,
+  "tune_users": 3000,
+  "checkpoint": "E:\\TA\\M3_GRID_E13\\a5f7d64d6796a40796\\R180_S50_M35.npz",
+  "parameters": {
+    "horizon": 180,
+    "recent_share": 0.5,
+    "half_life": 180.0,
+    "min_grad_weight": 0.35
+  }
+}

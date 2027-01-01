@@ -1,0 +1,24 @@
+{
+  "variant": "v5_ca_half_embedding",
+  "gamma": 0.5,
+  "rule_scale": 1.0,
+  "metric": "ndcg@10",
+  "score": 0.007541282552355447,
+  "epoch": 13,
+  "users": 3000,
+  "tune_hash": "c2fa0943a5a568c04337a763661bf2e8db1647720e9ea51a5787c7af1f59de46",
+  "learned_rules": [
+    0.01383325643837452,
+    0.006331510841846466
+  ],
+  "training_scale": 1.0,
+  "checkpoint_hash": {
+    "P": "1a5e9257e09a0544b9a9a302f12117ee3c9200958909b7e2a8386d641caa975e",
+    "Q": "667a7e166aa73ef03f4a05f0c58dbd5c7fed20fe7bf45b88206be36b9a2d5c86",
+    "B": "c89cebf20655cd2eb31a6e5d434fa7230ccc67adf93a99024c962dc996b8c794",
+    "Es": "bec59839ffa4aff68e0e6a7d35c8c3b79befae31b8c6a61d1267dd8158a57e5e",
+    "Ea": "64e12919b484b58ff191484922a4713bb438fd0ec61abb96d6a48e8a4a75c4e1",
+    "weights": "25ebf886eb046895df02f80704b978cc99fbc4d36c6a7d715b5abb91e3452d02"
+  },
+  "updates": 11067530
+}

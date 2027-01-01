@@ -1,0 +1,23 @@
+{
+  "weight": 5.0,
+  "ndcg10": 0.00800332935948307,
+  "gamma": 0.5,
+  "rule_scale": 1.0,
+  "history": "spread12",
+  "epoch": 13,
+  "users": 3000,
+  "temporal": "R180_S50_M35",
+  "grid": [
+    0.0,
+    1.0,
+    2.5,
+    4.0,
+    5.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "tuning_base": "M2",
+  "positive_fusion": true
+}

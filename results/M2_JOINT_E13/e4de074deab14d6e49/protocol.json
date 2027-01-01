@@ -1,0 +1,62 @@
+{
+  "version": "joint-uniform-unit-v1",
+  "files": {
+    "start": {
+      "size": 235509832,
+      "mtime_ns": 1793953548259330000
+    },
+    "cache": {
+      "size": 721777890,
+      "mtime_ns": 1793952726095216000
+    },
+    "months": {
+      "size": 17573419,
+      "mtime_ns": 1795072276361494500
+    }
+  },
+  "m1": "E:\\TA\\MF_BPR_EARLY_STOP_V1\\38aef3af5134e4fcbc",
+  "baseline_hash": {
+    "P": "ba2ddb58796bedf9a35b8623efa710fc85492f96138caaf3469d14208ae63389",
+    "Q": "dbf16000cca6e294697e4345aae656cdc9ff5b043e4b0768226d55eeac6f574b",
+    "B": "50a1ae54eb23673081e0326899fdeea913541cf8682a6dc77f5fea6966d8625f"
+  },
+  "seed": 2027,
+  "main": "703d5f121f372218571b664d31c9286a097983f02c3a056a1b2d0fad9b03d6dd",
+  "monitor": "f4d06fe68ef65fb3a44cbae10bb3ef34d1cfaaf6f269afeab80ac615ab07867c",
+  "tune": "c2fa0943a5a568c04337a763661bf2e8db1647720e9ea51a5787c7af1f59de46",
+  "grid": [
+    [
+      "v5_ca_joint",
+      1.0,
+      1.0
+    ],
+    [
+      "v5_ca_half_embedding",
+      0.5,
+      1.0
+    ],
+    [
+      "v5_ca_rules_only",
+      0.0,
+      1.0
+    ],
+    [
+      "v5_ca_embedding_only",
+      1.0,
+      0.0
+    ],
+    [
+      "v5_ca_half_rules",
+      1.0,
+      0.5
+    ],
+    [
+      "v5_ca_half_both",
+      0.5,
+      0.5
+    ]
+  ],
+  "train_context_scale": 1.0,
+  "batch": 32,
+  "block": 512
+}

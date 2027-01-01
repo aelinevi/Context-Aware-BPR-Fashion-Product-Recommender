@@ -1,0 +1,40 @@
+{
+  "config": {
+    "version": "historis13_v1",
+    "start": "2019-03-01",
+    "end": "2020-03-01",
+    "seed": 42,
+    "users": 5000,
+    "dim": 64,
+    "steps": 600000,
+    "extra": 240000,
+    "epochs": 13,
+    "graph_top": 64,
+    "graph_cap": 6,
+    "coocc_min": 2,
+    "gamma": 0.5,
+    "rho": 1.0,
+    "weight": 5.0,
+    "tail": 6,
+    "horizon": 180,
+    "recent_share": 0.5,
+    "min_weight": 0.35,
+    "reps": 999,
+    "batch": 32,
+    "block": 512
+  },
+  "cache": {
+    "size": 721777890,
+    "mtime_ns": 1793952726095216000
+  },
+  "train": [
+    "692a753ecd9dee08514feaf5a9807b70639f222d444c06a15a738bc3fa781f33",
+    "18d4d980b6a3d5b237321e646117e049aa1e24d077de379f6fd4b529e06f0a08",
+    "bc56755cec8467975df960fa61ff64ce80f3e64cd451967b30b5926d6e0df3a3",
+    "43aabc4e1cc8d69ec32e4779464b52c3e2c2b69e7ea74344c314eda75ce8a865",
+    "37aa0fea837d5880127c292860ebad968c8e3657f977da2b83aabd6e12dbb935"
+  ],
+  "cohort": "f5dc92b93729b42a2ed8dd827e316cfa6a2a841bb6ddfdb32d1dcf96954122ad",
+  "targets": "308c21b819a0003a564839de2172a59da2430e4aa8f1660361f7e5fb2951d3bd",
+  "months": "9962db8d50ba11736790b7ef15a5ffcd229c85b636ecedebc143f444393b1745"
+}

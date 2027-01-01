@@ -1,0 +1,41 @@
+﻿# Model artifacts
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+*.parquet
+checkpoints/
+cache/
+models_export/
+models_export_recent180/
+
+# Dataset
+data/raw/
+data/processed/
+images/
+transactions_train.csv
+customers.csv
+articles.csv
+main_users.csv
+tune_users.csv
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+
+# Local files
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

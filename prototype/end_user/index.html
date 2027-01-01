@@ -1,0 +1,1067 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FashionLab | Curated for You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f7f6f2;
+  --ink: #20221f;
+  --mute: #858780;
+  --line: #e5e3dc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Jost', sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+h1, h2, .logo {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* HEADER */
+
+header {
+  width: 100%;
+  min-height: 88px;
+  padding: 14px 5.5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: rgba(247,246,242,.97);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-size: 34px;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-link {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.nav-link:hover {
+  opacity: .55;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+input, select, button {
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid #aaa;
+  border-radius: 99px;
+  padding: 9px 17px;
+}
+
+input {
+  width: 145px;
+}
+
+button:hover, button.on {
+  background: var(--ink);
+  color: white;
+}
+
+/* MAIN */
+
+main {
+  width: 100%;
+  max-width: 1700px;
+  margin: auto;
+  padding: 0 5.5%;
+}
+
+/* HERO */
+
+.hero {
+  width: 100%;
+  min-height: 590px;
+  background:
+    linear-gradient(rgba(0,0,0,.30), rgba(0,0,0,.43)),
+    url("/header-fashion") center 42% / cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 85px 24px;
+  color: white;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 23px;
+}
+
+.hero h1 {
+  font-size: clamp(54px, 7vw, 96px);
+  letter-spacing: -2.5px;
+}
+
+.hero p {
+  max-width: 570px;
+  margin: 22px 0 28px;
+  font-size: 14px;
+}
+
+.chips {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.hero button, .hero select {
+  color: white;
+  border-color: rgba(255,255,255,.85);
+  padding: 10px 23px;
+}
+
+.hero button:hover, .hero button.on {
+  background: white;
+  color: var(--ink);
+}
+
+/* ACTIVITY DROPDOWN */
+
+.hero select {
+  min-width: 225px;
+  text-align: center;
+  cursor: pointer;
+  transition: background .25s ease, color .25s ease;
+}
+
+/* Selected activity becomes white */
+
+.hero select.has-selection {
+  background: #fff;
+  color: var(--ink);
+  border-color: #fff;
+}
+
+.hero select.has-selection:hover {
+  background: #fff;
+  color: var(--ink);
+}
+
+.hero select option {
+  color: var(--ink);
+  background: white;
+}
+
+/* MESSAGE */
+
+#msg {
+  text-align: center;
+  padding: 45px 12px;
+  color: var(--mute);
+}
+
+/* SECTION */
+
+#out {
+  padding-top: 78px;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 34px;
+}
+
+.kicker {
+  color: var(--mute);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: clamp(36px, 4vw, 53px);
+  letter-spacing: -.8px;
+}
+
+.description {
+  color: var(--mute);
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.count {
+  color: var(--mute);
+  font-size: 10px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  padding-bottom: 7px;
+}
+
+/* PRODUCT GRID */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 45px 24px;
+}
+
+figure {
+  position: relative;
+  min-width: 0;
+}
+
+.ph {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #eeede8;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mute);
+  font-size: 13px;
+}
+
+.ph img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .55s ease;
+}
+
+figure:hover .ph img {
+  transform: scale(1.035);
+}
+
+/* PHOTO FALLBACK */
+
+.photo-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  color: #999990;
+  font-size: 13px;
+  text-align: center;
+  background: #eeede8;
+  z-index: 0;
+}
+
+/* RANKING */
+
+.rank {
+  position: absolute;
+  z-index: 3;
+  top: 13px;
+  left: 13px;
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 400;
+}
+
+/* WISHLIST */
+
+.heart {
+  position: absolute;
+  z-index: 3;
+  top: 13px;
+  right: 13px;
+  width: 39px;
+  height: 39px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255,255,255,.96);
+  color: var(--ink);
+  font-size: 23px;
+  line-height: 1;
+}
+
+.heart:hover {
+  background: var(--ink);
+  color: white;
+}
+
+/* PRODUCT INFO */
+
+figcaption {
+  padding-top: 14px;
+}
+
+.article {
+  display: block;
+  color: var(--mute);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+
+figcaption b {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+  margin-bottom: 5px;
+}
+
+figcaption span:not(.article) {
+  display: block;
+  color: var(--mute);
+  font-size: 12px;
+}
+
+/* RECENT PURCHASED */
+
+.recent-section {
+  margin-top: 100px;
+  border-top: 1px solid var(--line);
+  padding-top: 55px;
+}
+
+.row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 190px;
+  gap: 22px;
+  overflow-x: auto;
+  padding: 28px 0 20px;
+  scrollbar-width: thin;
+}
+
+.row .ph {
+  aspect-ratio: 4 / 5;
+}
+
+/* FOOTER */
+
+footer {
+  max-width: 1700px;
+  margin: 85px auto 0;
+  padding: 25px 5.5% 32px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--mute);
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  header {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  main {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .header-right {
+    gap: 14px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+}
+
+@media (max-width: 700px) {
+  header {
+    min-height: 72px;
+    padding: 10px 17px;
+  }
+
+  .logo {
+    font-size: 27px;
+  }
+
+  .header-right {
+    gap: 8px;
+  }
+
+  .nav-link {
+    display: none;
+  }
+
+  input {
+    width: 105px;
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  form button {
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+
+  #guest {
+    display: none;
+  }
+
+  main {
+    padding: 0 17px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 55px 14px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+    letter-spacing: -1px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  #out {
+    padding-top: 52px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 13px;
+  }
+
+  .section-head {
+    align-items: start;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  .rank, .heart {
+    width: 32px;
+    height: 32px;
+    top: 9px;
+  }
+
+  .rank {
+    left: 9px;
+    font-size: 10px;
+  }
+
+  .heart {
+    right: 9px;
+    font-size: 20px;
+  }
+
+  figcaption b {
+    font-size: 13px;
+  }
+
+  .recent-section {
+    margin-top: 70px;
+  }
+
+  .row {
+    grid-auto-columns: 155px;
+  }
+
+  footer {
+    flex-direction: column;
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FashionLab</div>
+
+  <div class="header-right">
+    <a class="nav-link" href="#top">HOME</a>
+    <a class="nav-link" href="#out">MY PICKS</a>
+
+    <form id="f">
+      <input
+        id="user"
+        type="number"
+        min="0"
+        placeholder="Member ID"
+        aria-label="Member ID"
+        required
+      >
+
+      <button type="submit">Sign In</button>
+
+      <button type="button" id="guest">
+        Try Demo Account
+      </button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+
+    <div class="eyebrow">
+      Your Personal Style Destination
+    </div>
+
+    <h1>Curated for You</h1>
+
+    <p>
+      Discover pieces that match your style,
+      preferences, and every occasion.
+    </p>
+
+    <div class="chips" id="seasons"></div>
+
+    <div class="chips">
+      <select id="act" aria-label="Activity">
+        <option value="-1">My Favorite Activities</option>
+      </select>
+    </div>
+
+  </section>
+
+  <div id="msg" role="status">
+    Enter your member ID to see your recommendations.
+  </div>
+
+  <div id="out" hidden>
+
+    <section>
+
+      <div class="section-head">
+
+        <div>
+          <div class="kicker">Personalized Selection</div>
+
+          <h2>Your Top 10 Picks</h2>
+
+          <p class="description">
+            Handpicked recommendations based on your shopping preferences.
+          </p>
+        </div>
+
+        <div class="count">
+          TOP 10 COLLECTION
+        </div>
+
+      </div>
+
+      <div class="grid" id="items"></div>
+
+    </section>
+
+    <section class="recent-section">
+
+      <div class="kicker">Your Shopping History</div>
+
+      <h2>Recently Purchased</h2>
+
+      <p class="description">
+        A look at the pieces from your recent purchases.
+      </p>
+
+      <div class="row" id="recent"></div>
+
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+  <span>FashionLab — Your Personal Fashion Discovery</span>
+  <span>A fashion recommendation project with H&amp;M data.</span>
+</footer>
+
+<script>
+
+const $ = id => document.getElementById(id);
+
+const S = ['Spring', 'Summer', 'Autumn', 'Winter'];
+
+const T = [
+  '#c9d9cf',
+  '#f0d9a8',
+  '#dfc3b4',
+  '#c5d3e2'
+];
+
+let season = [
+  3,3,0,0,0,1,1,1,2,2,2,3
+][new Date().getMonth()];
+
+let user = null;
+let demo = [];
+let requestNo = 0;
+
+let liked = new Set();
+
+try {
+  liked = new Set(
+    JSON.parse(localStorage.getItem('liked') || '[]')
+  );
+} catch (e) {}
+
+
+/* ELEMENT HELPER */
+
+function el(tag, text, cls) {
+
+  const node = document.createElement(tag);
+
+  if (text !== undefined && text !== null) {
+    node.textContent = text;
+  }
+
+  if (cls) node.className = cls;
+
+  return node;
+
+}
+
+
+/* PRODUCT CARD */
+
+function card(x, showHeart = false, rank = null) {
+
+  const figure = el('figure');
+  const photo = el('div', '', 'ph');
+  const img = el('img');
+  const caption = el('figcaption');
+
+  img.src = '/img/' + encodeURIComponent(x.id);
+  img.alt = x.name || ('Article ' + x.id);
+  img.loading = 'lazy';
+
+  /*
+    Foto gagal dimuat:
+    hanya gambar yang dihapus,
+    ranking dan wishlist tetap aman.
+  */
+
+  img.onerror = () => {
+
+    if (img.dataset.failed === '1') return;
+
+    img.dataset.failed = '1';
+    img.remove();
+
+    const fallback = el(
+      'div',
+      'Photo unavailable',
+      'photo-fallback'
+    );
+
+    photo.prepend(fallback);
+
+  };
+
+  photo.append(img);
+
+  /* RANKING */
+
+  if (rank !== null) {
+
+    const badge = el(
+      'div',
+      String(rank + 1).padStart(2, '0'),
+      'rank'
+    );
+
+    photo.append(badge);
+
+  }
+
+  /* WISHLIST */
+
+  if (showHeart) {
+
+    const heart = el('button', '', 'heart');
+
+    const paintHeart = () => {
+
+      const active = liked.has(String(x.id));
+
+      heart.textContent = active ? '♥' : '♡';
+
+      heart.setAttribute(
+        'aria-pressed',
+        String(active)
+      );
+
+      heart.setAttribute(
+        'aria-label',
+        (active ? 'Remove from wishlist: ' : 'Add to wishlist: ') +
+        (x.name || x.id)
+      );
+
+    };
+
+    heart.onclick = () => {
+
+      const key = String(x.id);
+
+      if (liked.has(key)) {
+        liked.delete(key);
+      } else {
+        liked.add(key);
+      }
+
+      try {
+        localStorage.setItem(
+          'liked',
+          JSON.stringify([...liked])
+        );
+      } catch (e) {}
+
+      paintHeart();
+
+    };
+
+    paintHeart();
+
+    photo.append(heart);
+
+  }
+
+  /* ARTICLE NUMBER */
+
+  const article = el(
+    'span',
+    'ARTICLE NO. ' + x.id,
+    'article'
+  );
+
+  /* PRODUCT NAME */
+
+  const name = el(
+    'b',
+    x.name || ('Article ' + x.id)
+  );
+
+  /* PRODUCT DETAILS */
+
+  const details = el(
+    'span',
+    [x.type, x.colour]
+      .filter(Boolean)
+      .join(' · ')
+  );
+
+  caption.append(article, name, details);
+
+  figure.append(photo, caption);
+
+  return figure;
+
+}
+
+
+/* SEASON TABS */
+
+function tabs() {
+
+  $('seasons').replaceChildren(
+
+    ...S.map((label, index) => {
+
+      const button = el(
+        'button',
+        label,
+        index === season ? 'on' : ''
+      );
+
+      button.type = 'button';
+
+      button.onclick = () => {
+
+        season = index;
+
+        tabs();
+        load();
+
+      };
+
+      return button;
+
+    })
+
+  );
+
+  document.documentElement.style.setProperty(
+    '--tone',
+    T[season]
+  );
+
+}
+
+
+/* ACTIVITY SELECTED STATE */
+
+function updateActivityStyle() {
+
+  const selected = $('act').value !== '-1';
+
+  $('act').classList.toggle(
+    'has-selection',
+    selected
+  );
+
+}
+
+
+/* LOAD RECOMMENDATIONS */
+
+async function load() {
+
+  if (user === null) return;
+
+  const currentRequest = ++requestNo;
+
+  $('msg').hidden = false;
+
+  $('msg').textContent =
+    'Curating your personal selection...';
+
+  $('out').hidden = true;
+
+  try {
+
+    const response = await fetch(
+      `/api/recommend?user=${encodeURIComponent(user)}&season=${season}&activity=${encodeURIComponent($('act').value)}`
+    );
+
+    const data = await response.json();
+
+    if (currentRequest !== requestNo) return;
+
+    if (!response.ok) {
+
+      throw new Error(
+        data.error || 'Recommendation could not be loaded.'
+      );
+
+    }
+
+    /*
+      Ranking dari model tetap dipertahankan.
+      Tidak dilakukan sorting ulang.
+    */
+
+    const top10 = data.items.slice(0, 10);
+
+    $('items').replaceChildren(
+
+      ...top10.map(
+        (item, index) => card(item, true, index)
+      )
+
+    );
+
+    $('recent').replaceChildren(
+
+      ...data.recent.map(
+        item => card(item, false)
+      )
+
+    );
+
+    $('msg').hidden = true;
+
+    $('out').hidden = false;
+
+  } catch (error) {
+
+    if (currentRequest === requestNo) {
+      $('msg').textContent = error.message;
+    }
+
+  }
+
+}
+
+
+/* LOGIN */
+
+function login(memberId) {
+
+  user = memberId;
+
+  $('user').value = memberId;
+
+  $('act').value = '-1';
+
+  updateActivityStyle();
+
+  load();
+
+}
+
+$('f').onsubmit = event => {
+
+  event.preventDefault();
+
+  login(Number($('user').value));
+
+};
+
+
+/* DEMO ACCOUNT */
+
+$('guest').onclick = () => {
+
+  if (demo.length) {
+
+    login(
+      demo[
+        Math.floor(Math.random() * demo.length)
+      ]
+    );
+
+  }
+
+};
+
+
+/* ACTIVITY FILTER */
+
+$('act').onchange = () => {
+
+  updateActivityStyle();
+
+  load();
+
+};
+
+
+/* LOAD METADATA */
+
+fetch('/api/meta')
+
+  .then(response => {
+
+    if (!response.ok) {
+      throw new Error('Could not load app metadata.');
+    }
+
+    return response.json();
+
+  })
+
+  .then(meta => {
+
+    demo = meta.demo || [];
+
+    (meta.activities || []).forEach(
+      (activity, index) => {
+
+        const option = el('option', activity);
+
+        option.value = index;
+
+        $('act').append(option);
+
+      }
+    );
+
+    updateActivityStyle();
+
+  })
+
+  .catch(error => console.error(error));
+
+
+/* INITIALIZE */
+
+tabs();
+
+updateActivityStyle();
+
+</script>
+
+</body>
+</html>

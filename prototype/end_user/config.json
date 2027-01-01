@@ -1,0 +1,8 @@
+{
+  "project_root": "E:\\TA",
+  "export_folder": "models_export_recent180",
+  "articles_csv": "E:\\TA\\dataset\\data\\articles_final.csv",
+  "image_folder": "E:\\TA\\HF_DOWNLOAD\\data\\raw\\images",
+  "knn_weight": 5,
+  "tail": 6
+}

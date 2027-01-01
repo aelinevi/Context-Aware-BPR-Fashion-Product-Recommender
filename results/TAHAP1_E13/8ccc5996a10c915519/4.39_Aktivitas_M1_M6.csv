@@ -1,0 +1,39 @@
+﻿Label,Model,Target,Hit,Miss,Recall_micro_pct
+Accessories & Jewelry,M1,1121,0,1121,0.0
+Accessories & Jewelry,M6,1121,1,1120,0.08920606601248886
+Bags,M1,211,0,211,0.0
+Bags,M6,211,0,211,0.0
+Beauty & Cosmetics,M1,0,0,0,
+Beauty & Cosmetics,M6,0,0,0,
+Care & Maintenance,M1,0,0,0,
+Care & Maintenance,M6,0,0,0,
+Casual Wear,M1,18645,117,18528,0.6275140788415126
+Casual Wear,M6,18645,199,18446,1.067310270850094
+Footwear,M1,720,0,720,0.0
+Footwear,M6,720,0,720,0.0
+Formal & Work,M1,447,0,447,0.0
+Formal & Work,M6,447,2,445,0.44742729306487694
+Home & Living,M1,0,0,0,
+Home & Living,M6,0,0,0,
+Kids & Baby,M1,1,0,1,0.0
+Kids & Baby,M6,1,0,1,0.0
+Others,M1,124,0,124,0.0
+Others,M6,124,1,123,0.8064516129032258
+Outerwear & Winter,M1,429,0,429,0.0
+Outerwear & Winter,M6,429,0,429,0.0
+Party & Fashion,M1,8,0,8,0.0
+Party & Fashion,M6,8,1,7,12.5
+Pet,M1,0,0,0,
+Pet,M6,0,0,0,
+Sleepwear & Underwear,M1,3272,76,3196,2.3227383863080684
+Sleepwear & Underwear,M6,3272,62,3210,1.8948655256723717
+Sports & Activewear,M1,437,20,417,4.576659038901601
+Sports & Activewear,M6,437,15,422,3.4324942791762014
+Stationery,M1,0,0,0,
+Stationery,M6,0,0,0,
+Swimwear,M1,3971,0,3971,0.0
+Swimwear,M6,3971,19,3952,0.4784688995215311
+Toys & Entertainment,M1,0,0,0,
+Toys & Entertainment,M6,0,0,0,
+Unknown,M1,0,0,0,
+Unknown,M6,0,0,0,

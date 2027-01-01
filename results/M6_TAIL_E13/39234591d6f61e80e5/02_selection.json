@@ -1,0 +1,14 @@
+{
+  "M6": "Tail-6",
+  "tail_k": 6,
+  "weight": 5.0,
+  "temporal": "R180_S50_M35",
+  "epoch": 13,
+  "gamma": 0.5,
+  "rho": 1.0,
+  "users": 3000,
+  "metric": "ndcg@10",
+  "score": 0.01054206490148278,
+  "control": 0.008973972886174512,
+  "preferred": "M6"
+}

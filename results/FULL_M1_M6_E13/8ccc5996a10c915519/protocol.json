@@ -1,0 +1,151 @@
+{
+  "version": "full_m1_m6_v1",
+  "models": {
+    "M1": {
+      "P": "ba2ddb58796bedf9a35b8623efa710fc85492f96138caaf3469d14208ae63389",
+      "Q": "dbf16000cca6e294697e4345aae656cdc9ff5b043e4b0768226d55eeac6f574b",
+      "B": "50a1ae54eb23673081e0326899fdeea913541cf8682a6dc77f5fea6966d8625f"
+    },
+    "M6": {
+      "P": "4caef6c70ae21fab9c749d9c555e79cf08055c4fc69cd05204d6d8ba998b2bc8",
+      "Q": "70066a35f5aff8f474c3b48608c65cc15cbba6e7f373ca0c6bd667d3d3ceaf18",
+      "B": "9c2cf4a9cc8dae9d86e1bfed926a3d27fa4327bf9a857f399153c45a917fe963",
+      "Es": "bec59839ffa4aff68e0e6a7d35c8c3b79befae31b8c6a61d1267dd8158a57e5e",
+      "Ea": "64e12919b484b58ff191484922a4713bb438fd0ec61abb96d6a48e8a4a75c4e1",
+      "weights": "25ebf886eb046895df02f80704b978cc99fbc4d36c6a7d715b5abb91e3452d02"
+    }
+  },
+  "selection": {
+    "M6": "Tail-6",
+    "tail_k": 6,
+    "weight": 5.0,
+    "temporal": "R180_S50_M35",
+    "epoch": 13,
+    "gamma": 0.5,
+    "rho": 1.0,
+    "users": 3000,
+    "metric": "ndcg@10",
+    "score": 0.01054206490148278,
+    "control": 0.008973972886174512,
+    "preferred": "M6"
+  },
+  "source": {
+    "version": "tail_v1",
+    "previous": {
+      "version": "spread12_v1",
+      "model_hash": {
+        "M2": {
+          "P": "1a5e9257e09a0544b9a9a302f12117ee3c9200958909b7e2a8386d641caa975e",
+          "Q": "667a7e166aa73ef03f4a05f0c58dbd5c7fed20fe7bf45b88206be36b9a2d5c86",
+          "B": "c89cebf20655cd2eb31a6e5d434fa7230ccc67adf93a99024c962dc996b8c794",
+          "Es": "bec59839ffa4aff68e0e6a7d35c8c3b79befae31b8c6a61d1267dd8158a57e5e",
+          "Ea": "64e12919b484b58ff191484922a4713bb438fd0ec61abb96d6a48e8a4a75c4e1",
+          "weights": "25ebf886eb046895df02f80704b978cc99fbc4d36c6a7d715b5abb91e3452d02"
+        },
+        "M3": {
+          "P": "4caef6c70ae21fab9c749d9c555e79cf08055c4fc69cd05204d6d8ba998b2bc8",
+          "Q": "70066a35f5aff8f474c3b48608c65cc15cbba6e7f373ca0c6bd667d3d3ceaf18",
+          "B": "9c2cf4a9cc8dae9d86e1bfed926a3d27fa4327bf9a857f399153c45a917fe963",
+          "Es": "bec59839ffa4aff68e0e6a7d35c8c3b79befae31b8c6a61d1267dd8158a57e5e",
+          "Ea": "64e12919b484b58ff191484922a4713bb438fd0ec61abb96d6a48e8a4a75c4e1",
+          "weights": "25ebf886eb046895df02f80704b978cc99fbc4d36c6a7d715b5abb91e3452d02"
+        }
+      },
+      "m2": {
+        "variant": "v5_ca_half_embedding",
+        "gamma": 0.5,
+        "rule_scale": 1.0,
+        "metric": "ndcg@10",
+        "score": 0.007541282552355447,
+        "epoch": 13,
+        "users": 3000,
+        "tune_hash": "c2fa0943a5a568c04337a763661bf2e8db1647720e9ea51a5787c7af1f59de46",
+        "learned_rules": [
+          0.01383325643837452,
+          0.006331510841846466
+        ],
+        "training_scale": 1.0,
+        "checkpoint_hash": {
+          "P": "1a5e9257e09a0544b9a9a302f12117ee3c9200958909b7e2a8386d641caa975e",
+          "Q": "667a7e166aa73ef03f4a05f0c58dbd5c7fed20fe7bf45b88206be36b9a2d5c86",
+          "B": "c89cebf20655cd2eb31a6e5d434fa7230ccc67adf93a99024c962dc996b8c794",
+          "Es": "bec59839ffa4aff68e0e6a7d35c8c3b79befae31b8c6a61d1267dd8158a57e5e",
+          "Ea": "64e12919b484b58ff191484922a4713bb438fd0ec61abb96d6a48e8a4a75c4e1",
+          "weights": "25ebf886eb046895df02f80704b978cc99fbc4d36c6a7d715b5abb91e3452d02"
+        },
+        "updates": 11067530
+      },
+      "m3": {
+        "selected": "R180_S50_M35",
+        "top_ndcg": "R180_S50_M35",
+        "epoch": 13,
+        "updates": 11067530,
+        "gamma": 0.5,
+        "rule_scale": 1.0,
+        "tune_users": 3000,
+        "checkpoint": "E:\\TA\\M3_GRID_E13\\a5f7d64d6796a40796\\R180_S50_M35.npz",
+        "parameters": {
+          "horizon": 180,
+          "recent_share": 0.5,
+          "half_life": 180.0,
+          "min_grad_weight": 0.35
+        }
+      },
+      "graph": "E:\\TA\\V5_ITEMKNN_TRAIN_ONLY\\graphs\\itemknn_train_c758caa0a8c7fa0e4938.npz",
+      "graph_stamp": {
+        "size": 5243481,
+        "mtime_ns": 1794566444323506900
+      },
+      "tune": "c2fa0943a5a568c04337a763661bf2e8db1647720e9ea51a5787c7af1f59de46",
+      "main": "703d5f121f372218571b664d31c9286a097983f02c3a056a1b2d0fad9b03d6dd",
+      "weights": [
+        0.0,
+        1.0,
+        2.5,
+        4.0,
+        5.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0
+      ],
+      "batch": 32,
+      "block": 512,
+      "objective": "max ndcg@10, smaller weight for exact tie"
+    },
+    "fusion": {
+      "weight": 5.0,
+      "ndcg10": 0.00800332935948307,
+      "gamma": 0.5,
+      "rule_scale": 1.0,
+      "history": "spread12",
+      "epoch": 13,
+      "users": 3000,
+      "temporal": "R180_S50_M35",
+      "grid": [
+        0.0,
+        1.0,
+        2.5,
+        4.0,
+        5.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0
+      ],
+      "tuning_base": "M2",
+      "positive_fusion": true
+    },
+    "tails": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "dates": "2864002c56228b41f786bc0f1c3e57c462ba103aa15eb58dcb7f86e151a68ada",
+    "tie": "descending item index on same day"
+  },
+  "full": "95b72919f0c8292f82f7037317d0ca049f1bfeb72c1b202646ffd93f607314c1"
+}

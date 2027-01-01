@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+numba
+tqdm
+matplotlib
+seaborn
+datasets
+huggingface-hub
+fsspec
+openpyxl
+streamlit
+jupyter
+ipykernel
